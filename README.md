@@ -240,6 +240,7 @@ Spring AI is a project from the Spring team that provides a familiar and consist
 - [Spring AI with QianFan](https://gitee.com/dino9527/spring-ai-examples.git) - Spring AI support for various AI language models from QianFan. Shows how to interact with QianFan language models and create a multilingual conversational assistant based on QianFan models.
 - [Similarity Search using Spring AI](https://github.com/thecodemonkey/SimilaritySearch) - Implementation of a simple similarity search. Demonstrating how to use Kotlin or Java with Spring-AI to generate embeddings and perform simple similarity searches (March 2025)
 - [Spring AI Shopping Agent with Short-Term & Long-Term Memory](https://github.com/dominikcebula/spring-ai-shopping-agent) - AI-powered shopping assistant built with Spring AI and the Model Context Protocol (MCP).
+- [Spring AI RAG Starter](https://github.com/Morpheous7/Spring-AI-RAG-Starter) - Ready-to-run RAG service with Spring Boot 4, Spring AI 2 and pgvector: upload PDFs or docs and ask questions from a web page or REST API. Search works without an API key; optional OpenAI answers cite their sources (2026)
 
 ### UI Clients
 
