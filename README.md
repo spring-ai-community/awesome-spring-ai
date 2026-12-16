@@ -253,6 +253,8 @@ Spring AI is a project from the Spring team that provides a familiar and consist
 
 - [YPipe](https://ypipe.com/) ([GitHub](https://github.com/iunera/ypipe)) - A Java-native, airgapped local AI orchestration engine built with Spring AI and JavaFX that works on Linux, Windows, and macOS. It bundles a high-performance inference engine, specialized models, and MCP servers into a single zero-dependency executable or JBang script. This "Model Switchboard" enables autonomous agent workflows with 100% data sovereignty, bridging local intelligence with enterprise systems.
 
+- [deeptutor-pro](https://github.com/joey-zhou/deeptutor-pro) - An Apache-2.0 multi-tenant institutional AI tutoring server and Vue 3.5 split-screen workspace built with Java 25, Spring Boot 4.2, and Spring AI 2.1. Features 4-tier academic RBAC (`Institution / Class / Instructor / Student / Guardian`), pure Apache-2.0 `PDFBox` coordinate highlighting, full-duplex interruptible voice tutoring (`/ws/voice`), minor safety guardrails, and an optional HTTP bridge to `HKUDS/DeepTutor`.
+
 ### CLI Applications
 
 - [Spring AI Chat Bot CLI](https://github.com/tzolov/spring-ai-cli-chatbot) - Command-line chatbot with Retrieval-Augmented Generation (RAG) and conversational memory capabilities. Demonstrates how to build interactive CLI applications with Spring AI.
