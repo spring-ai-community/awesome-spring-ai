@@ -249,8 +249,6 @@ Spring AI is a project from the Spring team that provides a familiar and consist
 
 - [DocumentGPT](https://github.com/salmar/documentgpt-spring-ai) - A RAG-based document query system by Sergi Almar that allows users to upload documents and chat with them using Spring AI's vector search capabilities. Features a web-based user interface for document upload and interactive querying.
 
-- [Spring AI Playground](https://github.com/JM-Lab/spring-ai-playground) - A web UI designed to make it easy for Java developers to experiment with and integrate AI models. Provides an interactive interface for testing different prompts and models.
-
 - [YPipe](https://ypipe.com/) ([GitHub](https://github.com/iunera/ypipe)) - A Java-native, airgapped local AI orchestration engine built with Spring AI and JavaFX that works on Linux, Windows, and macOS. It bundles a high-performance inference engine, specialized models, and MCP servers into a single zero-dependency executable or JBang script. This "Model Switchboard" enables autonomous agent workflows with 100% data sovereignty, bridging local intelligence with enterprise systems.
 
 ### CLI Applications
@@ -270,6 +268,7 @@ Spring AI is a project from the Spring team that provides a familiar and consist
 
 - [Arconia Ollama Dev Service](https://arconia.io/docs/arconia/latest/dev-services/ollama/) - A Spring Boot development service that automatically manages Ollama instances for local LLM development. Simplifies testing and development with local models by handling container lifecycle and configuration. Integrates seamlessly with Spring AI's Ollama support.
 - [json-io](https://github.com/jdereg/json-io) — Java library with full TOON read/write support for LLM-optimized serialization. Achieves 40-50% token reduction vs JSON while handling complex object graphs, cyclic references, and generics.
+- [Spring AI Playground](https://github.com/spring-ai-community/spring-ai-playground) - A desktop app and safe local execution layer for AI agent tools, built on Spring AI. Your AI builds MCP tools that go live only after a test run passes, uses other MCP servers through a proxy that scores and fingerprints them, and ships vetted tools as standalone Docker MCP servers. Every call is recorded and can be exported over OTLP to the published Grafana dashboards, and publishing, deleting or changing what is exposed waits for human approval by default.
 
 ### Model Context Protocol
 
