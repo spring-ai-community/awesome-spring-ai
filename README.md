@@ -291,6 +291,7 @@ Spring AI is a project from the Spring team that provides a familiar and consist
 - [GitHub MCP Application](https://x.com/Stephan007/status/1910640447740838356) - A 100% Java GitHub MCP application built on Spring AI by Stephan Janssen, creator of Devoxx.
 - [Druid MCP Server](https://github.com/iunera/druid-mcp-server) - A Java-based Enterprise MCP server for Apache Druid that provides extensive tools, resources, and AI-assisted prompts for managing and analyzing Druid clusters using spring-ai-1.1.0 Milestone with the new @Mcp Annotations (@McpTool) and Oauth
 - [AWS Sample MCP Demos](https://github.com/aws-samples/Sample-Model-Context-Protocol-Demos) - Collection of examples showing how to use Model Context Protocol with AWS services, including Spring AI implementations.
+- [omi-ai](https://github.com/joey-zhou/omi-ai) - Self-hosted voice memory workspace and Omi wearable backend built with Java 25, Spring Boot 4.2, Spring AI 2.1, Qdrant, and local CPU ONNX speaker ID, exposing a Streamable HTTP MCP server (`/mcp`).
 
 ## Community
 
