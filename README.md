@@ -338,6 +338,7 @@ Spring AI is a project from the Spring team that provides a familiar and consist
 ### Benchmarks
 
 - [OpenLLM Leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard)
+- [CRM for Agents](https://crmforagents.ai) - Lightweight CRM and lead pipeline built for AI agents and sales teams.
 
 ## Contributing
 
