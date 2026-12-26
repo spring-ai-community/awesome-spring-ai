@@ -258,6 +258,7 @@ Spring AI is a project from the Spring team that provides a familiar and consist
 - [Spring AI Chat Bot CLI](https://github.com/tzolov/spring-ai-cli-chatbot) - Command-line chatbot with Retrieval-Augmented Generation (RAG) and conversational memory capabilities. Demonstrates how to build interactive CLI applications with Spring AI.
 
 - [Spring AI Powered Local CLI Chat Bot](https://github.com/JM-Lab/spring-ai-local-cli-chatbot) - A fully local, Spring AI-powered CLI chatbot that runs entirely on your machine with no external services required. Perfect for offline development or privacy-sensitive applications.
+- [HexaForge AI](https://github.com/batraparas/hexaforge-ai) - Open-source Java 21 / Spring Boot CLI that audits legacy APIs for Hexagonal Architecture violations, N+1 loops, and Java anti-patterns, suggests minimal diffs via Spring AI (zero-egress Ollama default with `EgressGuard` and pre-flight secret scrubbing), verifies golden-master JSON parity, and benchmarks before/after latency. (Apache-2.0, Maven Central `io.github.batraparas:hexaforge-cli:0.2.0`)
 
 ### Extensions and Forks
 
